@@ -1,0 +1,12 @@
+# .gitignore
+
+# Ignore node_modules (if you ever use npm)
+node_modules/
+
+# Ignore log files and OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Ignore VS Code settings (optional)
+.vscode/
